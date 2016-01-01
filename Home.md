@@ -13,6 +13,6 @@ Welcome to Engarda Wiki. (Public version)
 1. Read design rules and follow them. 
 2. If you want to change a schematic sheet that is not assigned to you notify its manager first. It might require merging with current version before you can access it.  
 3. You are free to change the content of schematic sheets assigned to you or add new sheets lower in hierarchy than the sheet you add them to as long high-level sheets are yours.  
-4. After creating/changing significant of the schematic remember to check it and update public repository ASAP. 
+4. After making significant changes of the schematic remember to check it and update public repository ASAP. 
 
 
