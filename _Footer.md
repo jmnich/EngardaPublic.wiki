@@ -1,0 +1,1 @@
+**SETE** - _Student Extraterrestrial Technology Evaluation_ from Wroclaw University of Technology, Department of Electronics, Microsystems and Photonics
