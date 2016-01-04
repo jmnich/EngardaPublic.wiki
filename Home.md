@@ -5,7 +5,7 @@ Welcome to Engarda Wiki. (Public version)
 3. All 3 projects use the same set of libraries: Engarda_schem_lib
 4. design_rules.txt - this file contains a set of rules which all contributors are obliged to follow in order to keep the project clear. 
 5. ds directory, which contains datasheets of ICs used in the project. 
-6. **DON'T EVER USE LIBRARIES WHICH ARE NOT LOCATED IN engarda_schem_lib. EVER!**
+6. **DON'T EVER USE LIBRARIES WHICH ARE NOT LOCATED IN engarda_schem_lib.**
 
 ***
 
