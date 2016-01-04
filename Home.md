@@ -6,7 +6,7 @@ Welcome to Engarda Wiki. (Public version)
 4. design_rules.txt - this file contains a set of rules which all contributors are obliged to follow in order to keep the project clear. 
 5. ds directory, which contains datasheets of ICs used in the project. 
 
-**OLD**
+**OLD** **OLD** **OLD** **OLD** **OLD** **OLD** **OLD** **OLD** **OLD**
 1. KiCAD project called engarda_0. 
 2. cirtical_parts_list.txt - this file contains a list of most important parts (practically all ICs) considering ways to obtain this parts and their cost. 
 3. design_rules.txt - this file contains a set of rules which all contributors are obliged to follow in order to keep the project clear. 
